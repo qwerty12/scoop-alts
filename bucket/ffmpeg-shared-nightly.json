@@ -1,18 +1,18 @@
 {
-    "version": "129710",
+    "version": "129784",
     "description": "A complete, cross-platform solution to record, convert and stream audio and video. (yt-dlp build)",
     "homepage": "https://ffmpeg.org",
     "license": "GPL-3.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/yt-dlp/FFmpeg-Builds/releases/download/autobuild-2026-12-09-00-44/ffmpeg-N-129710-g23f0980955-win64-gpl-shared.zip",
-            "hash": "c15cc6cb2b88644578791f7f74595da4ac8ea85986d17f08bd16e7a89bdc31c9",
-            "extract_dir": "ffmpeg-N-129710-g23f0980955-win64-gpl-shared"
+            "url": "https://github.com/yt-dlp/FFmpeg-Builds/releases/download/autobuild-2026-12-10-05-04/ffmpeg-N-129784-gdbae3e20a8-win64-gpl-shared.zip",
+            "hash": "e6aa314b22b9aac5822c0bfb74e3d9e33f497b3ca8d426c47f158f0e3a1790eb",
+            "extract_dir": "ffmpeg-N-129784-gdbae3e20a8-win64-gpl-shared"
         },
         "32bit": {
-            "url": "https://github.com/yt-dlp/FFmpeg-Builds/releases/download/autobuild-2026-12-09-00-44/ffmpeg-N-129710-g23f0980955-win32-gpl-shared.zip",
-            "hash": "78485cdfdbc05af558d182be31f621610295f5f5943fc83d64199b58490a0104",
-            "extract_dir": "ffmpeg-N-129710-g23f0980955-win32-gpl-shared"
+            "url": "https://github.com/yt-dlp/FFmpeg-Builds/releases/download/autobuild-2026-12-10-05-04/ffmpeg-N-129784-gdbae3e20a8-win32-gpl-shared.zip",
+            "hash": "8d6e4807e3bb674f4beb227f3de079060786006fab7e607a9b548f98575b4a22",
+            "extract_dir": "ffmpeg-N-129784-gdbae3e20a8-win32-gpl-shared"
         }
     },
     "bin": [
