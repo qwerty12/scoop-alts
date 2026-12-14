@@ -1,5 +1,5 @@
 {
-    "version": "20261213123220+55de5f1627",
+    "version": "20261214124830+55de5f1627",
     "description": "Video player based on MPlayer/mplayer2 (nightly builds by zhongfly, AVX2 required)",
     "homepage": "https://mpv.io",
     "license": "LGPL-2.1-or-later,GPL-2.0-or-later",
@@ -12,8 +12,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/zhongfly/mpv-winbuild/releases/download/2026-12-13-55de5f1627/mpv-x86_64-v3-20261213-git-55de5f1627.7z",
-            "hash": "c030b4521c45f7000bb64021de744d3fbd2a967448f198fa0d12d9584cd9451d"
+            "url": "https://github.com/zhongfly/mpv-winbuild/releases/download/2026-12-14-55de5f1627/mpv-x86_64-v3-20261214-git-55de5f1627.7z",
+            "hash": "21f1a8a6f8dcf510bf7e506b773b87d7b619247ed46c9ae56d72464a1a942df9"
         }
     },
     "pre_install": "Remove-Item \"$dir\\updater.bat\"",
