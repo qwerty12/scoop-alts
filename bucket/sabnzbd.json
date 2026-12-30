@@ -1,5 +1,5 @@
 {
-    "version": "5.2.1RC2",
+    "version": "5.2.1",
     "description": "The automated Usenet download tool (Beta/RC if available)",
     "homepage": "https://sabnzbd.org",
     "license": "GPL-2.0-or-later",
@@ -9,11 +9,11 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/sabnzbd/sabnzbd/releases/download/5.2.1RC2/SABnzbd-5.2.1RC2-win64-bin.zip",
-            "hash": "38cca8daf4dcecb5a0352867eba50916127096fd71e47a629be193258f6ca8bf"
+            "url": "https://github.com/sabnzbd/sabnzbd/releases/download/5.2.1/SABnzbd-5.2.1-win64-bin.zip",
+            "hash": "f3c6af40887d2f1a3b7c393356080f76b106d5fd07d2fbc41ecdb7caf3e54a03"
         }
     },
-    "extract_dir": "SABnzbd-5.2.1RC2",
+    "extract_dir": "SABnzbd-5.2.1",
     "bin": [
         "SABnzbd-console.exe",
         [
